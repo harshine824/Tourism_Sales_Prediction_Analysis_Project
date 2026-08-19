@@ -1,0 +1,362 @@
+create database Tourism_data;
+use Tourism_data;
+DROP TABLE IF exists tourism_sales;
+CREATE TABLE tourism_sales (
+    Booking_ID INT,
+    Booking_Date VARCHAR(20),
+    Travel_Date VARCHAR(20),
+    Package_Name VARCHAR(100),
+    Destination VARCHAR(100),
+    Customer_Type VARCHAR(50),
+    Age INT,
+    Gender VARCHAR(20),
+    Number_of_Travelers INT,
+    Price_Per_Person DECIMAL(10,2),
+    Discount_Percent DECIMAL(5,2),
+    Sales_Amount DECIMAL(12,2),
+    Season VARCHAR(30),
+    Payment_Method VARCHAR(50),
+    Booking_Channel VARCHAR(50),
+    Booking_year int,
+    Booking_month varchar(20),
+    Quarter_year varchar(2)
+);
+DESCRIBE tourism_sales;
+select * from tourism_sales;
+
+-- Top N Problems
+-- Find the top 5 destinations by sales.
+SELECT 
+    Destination, SUM(Sales_Amount) AS Total_Sales
+FROM
+    tourism_sales
+GROUP BY Destination
+ORDER BY Total_Sales DESC
+LIMIT 5;
+
+-- Find the top 5 tourism packages by revenue.
+SELECT 
+    package_name, ROUND(SUM(Sales_Amount), 0) AS Total_Revenue
+FROM
+    tourism_sales
+GROUP BY Package_Name
+ORDER BY Total_Revenue DESC
+LIMIT 5;
+
+-- Find the top 5 bookings with the highest sales amount.
+
+SELECT 
+    Booking_ID, Destination, Package_Name, Sales_Amount
+FROM
+    tourism_sales
+ORDER BY Sales_Amount DESC
+LIMIT 5;
+
+-- Find the top 3 destinations by number of bookings.
+
+SELECT
+    Destination,
+    No_of_Bookings,
+    rnk
+FROM (
+    SELECT
+        Destination,
+        COUNT(Booking_ID) AS No_of_Bookings,
+        DENSE_RANK() OVER (
+            ORDER BY COUNT(Booking_ID) DESC
+        ) AS rnk
+    FROM tourism_sales
+    GROUP BY Destination
+) t
+WHERE rnk <= 3;
+
+--  Find the top 3 packages by average sales.
+
+SELECT 
+    Package_name, ROUND(AVG(sales_amount), 2) AS avg_pack_sales
+FROM
+    tourism_sales
+GROUP BY Package_name
+ORDER BY avg_pack_sales DESC
+LIMIT 3;
+
+-- HAVINGS
+-- Find destinations having total sales greater than ₹2,00,000.
+
+SELECT 
+    DESTINATION, ROUND(SUM(SALES_AMOUNT), 0) AS TOTAL_SALES
+FROM
+    TOURISM_SALES
+GROUP BY DESTINATION
+HAVING TOTAL_SALES > 200000
+ORDER BY TOTAL_SALES;
+
+-- Find packages having more than 10 bookings.
+
+SELECT 
+    PACKAGE_NAME, COUNT(BOOKING_ID) AS TOTAL_BOOKINGS
+FROM
+    TOURISM_SALES
+GROUP BY PACKAGE_NAME
+HAVING TOTAL_BOOKINGS > 10
+ORDER BY TOTAL_BOOKINGS;
+
+-- Find customer types having average sales greater than ₹30,000.
+
+SELECT 
+    CUSTOMER_TYPE, ROUND(AVG(SALES_AMOUNT), 2) AS AVG_SALES
+FROM
+    TOURISM_SALES
+GROUP BY CUSTOMER_TYPE
+HAVING AVG_SALES > 30000
+
+ORDER BY AVG_SALES;
+
+-- Find destinations having more than 20 bookings.
+
+SELECT 
+    DESTINATION, COUNT(BOOKING_ID) AS TOTAL_BOOKINGS
+FROM
+    TOURISM_SALES
+GROUP BY DESTINATION
+HAVING TOTAL_BOOKINGS > 20
+ORDER BY TOTAL_BOOKINGS;
+
+-- Find payment methods used for more than 50 bookings.
+
+SELECT 
+    PAYMENT_METHOD, COUNT(BOOKING_ID) AS TOTAL_BOOKINGS
+FROM
+    TOURISM_SALES
+GROUP BY PAYMENT_METHOD
+HAVING TOTAL_BOOKINGS > 50
+ORDER BY TOTAL_BOOKINGS;
+
+select * from tourism_sales;
+-- what is total sales by year
+
+SELECT 
+    booking_year, ROUND(SUM(Sales_amount), 0)
+FROM
+    tourism_sales
+GROUP BY booking_year
+ORDER BY Booking_year;
+
+
+-- Which destination generates the highest sales?
+
+SELECT 
+    Destination, ROUND(SUM(Sales_Amount), 0) AS highest_sales
+FROM
+    tourism_sales
+GROUP BY Destination
+ORDER BY SUM(Sales_Amount) DESC
+LIMIT 1;
+
+
+-- Which package is most popular?
+
+SELECT 
+    Package_Name, COUNT(*) AS Bookings
+FROM
+    tourism_sales
+GROUP BY Package_Name
+ORDER BY bookings DESC
+limit 1;
+
+
+-- Which customer type spends the most?
+
+SELECT 
+    Customer_Type, SUM(Sales_Amount) AS Most_spend_cust_type
+FROM
+    tourism_sales
+GROUP BY Customer_Type
+ORDER BY Most_spend_cust_type DESC
+LIMIT 1;
+
+
+-- Which season generates the highest sales?
+
+SELECT 
+    Season, ROUND(SUM(Sales_Amount), 0) AS Total_season_sales
+FROM
+    tourism_sales
+GROUP BY Season
+ORDER BY Total_season_sales DESC
+LIMIT 1;
+
+-- What are the monthly sales trends?
+
+SELECT 
+    booking_month, ROUND(SUM(Sales_Amount), 2) AS monthly_sales
+FROM
+    tourism_sales
+GROUP BY Booking_month
+ORDER BY monthly_sales;
+
+-- What is the year-over-year growth?
+
+WITH yearly_sales AS (
+    SELECT 
+        Booking_year ,
+        SUM(Sales_Amount) AS Total_Sales
+    FROM tourism_sales
+    GROUP BY Booking_year
+)
+SELECT
+    Booking_year,
+    Total_Sales,
+    LAG(Total_Sales) OVER (ORDER BY Booking_year) AS Previous_Year_Sales,
+    ROUND(
+        (Total_Sales - LAG(Total_Sales) OVER (ORDER BY Booking_year))
+        / LAG(Total_Sales) OVER (ORDER BY Booking_year) * 100,
+        2
+    ) AS Growth_Percentage
+FROM yearly_sales
+ORDER BY Booking_year;
+
+
+-- Increasing/declining destinations/packages  
+
+SELECT 
+    destination, booking_year, SUM(Sales_Amount)
+FROM
+    tourism_sales
+GROUP BY destination , booking_year
+ORDER BY destination , booking_year;
+
+
+-- Average spending by customer type
+
+SELECT 
+    customer_type,
+    ROUND(AVG(Sales_Amount), 2) AS average_spending
+FROM
+    tourism_sales
+GROUP BY customer_type
+ORDER BY average_spending DESC;
+
+-- Customer Analysis
+-- Find the average age of customers.
+
+select avg(age)
+from tourism_sales;
+
+-- Find the average age of customers for each destination.
+SELECT 
+    destination, ROUND(AVG(age), 0)
+FROM
+    tourism_sales
+GROUP BY destination
+ORDER BY destination;
+
+-- Find the number of bookings by gender.
+
+SELECT 
+    gender, COUNT(*) AS no_of_bookings
+FROM
+    tourism_sales
+GROUP BY gender;
+
+-- Find total sales by gender.
+
+SELECT 
+    gender, SUM(Sales_Amount) AS Sales_by_Gender
+FROM
+    tourism_sales
+GROUP BY gender;
+
+-- Find the most popular destination among family customers.
+
+SELECT 
+    destination, COUNT(*) AS total_bookings
+FROM
+    tourism_sales
+WHERE
+    customer_type = 'Family'
+GROUP BY destination
+ORDER BY total_bookings DESC
+LIMIT 1;
+
+-- Find the most popular destination among couples.
+
+SELECT 
+    destination, COUNT(*) AS total_bookings
+FROM
+    tourism_sales
+WHERE
+    customer_type = 'Couple'
+GROUP BY destination
+ORDER BY total_bookings DESC
+LIMIT 1;
+
+-- Find the average number of travelers for each customer type.
+
+SELECT 
+    customer_type,
+    ROUND(AVG(Number_of_Travelers), 2) AS Avg_travlers
+FROM
+    tourism_sales
+GROUP BY customer_type;
+
+-- Advanced SQL
+-- Find the highest-selling package in each destination.
+
+SELECT DESTINATION, PACKAGE_NAME,TOT_SALES,RNK
+FROM(
+SELECT 
+DESTINATION,
+PACKAGE_NAME,
+SUM(SALES_AMOUNT) AS TOT_SALES,
+dense_rank() OVER(PARTITION BY DESTINATION ORDER BY SUM(Sales_Amount) DESC) AS RNK
+FROM TOURISM_SALES
+GROUP BY DESTINATION,PACKAGE_NAME) T
+WHERE RNK <= 1;
+
+
+-- Find the top 3 packages in each destination based on sales.
+
+SELECT DESTINATION,PACKAGE_NAME,TOT_SALES,RNK
+FROM(
+SELECT DESTINATION,
+PACKAGE_NAME,
+SUM(SALES_AMOUNT) AS TOT_SALES,
+dense_rank() OVER(PARTITION BY DESTINATION ORDER BY SUM(SALES_AMOUNT) DESC) AS RNK
+FROM tourism_sales
+GROUP BY DESTINATION,PACKAGE_NAME) T
+WHERE RNK <= 3;
+
+-- Find each destination's percentage contribution to total sales.
+
+SELECT 
+    DESTINATION,
+    SUM(SALES_AMOUNT) AS TOT_SALES,
+    ROUND(SUM(SALES_AMOUNT) / (SELECT 
+                    SUM(SALES_AMOUNT)
+                FROM
+                    TOURISM_SALES) * 100,
+            2) AS SALES_PERCENT
+FROM
+    tourism_sales
+GROUP BY DESTINATION
+ORDER BY SALES_PERCENT DESC;
+
+-- Find the monthly sales growth compared with the previous month.
+ 
+WITH MONTHLY_SALES AS (
+SELECT MONTH(str_to_date(BOOKING_DATE,"%d-%m-%Y"))  AS MONTHS,
+SUM(SALES_AMOUNT)AS TOT_SALES
+FROM tourism_sales
+group by MONTH(str_to_date(BOOKING_DATE,"%d-%m-%Y"))  
+)
+SELECT MONTHS,TOT_SALES,	
+LAG(TOT_SALES) OVER(ORDER BY MONTHS )AS PREV_MONTH_SALES,
+ROUND((TOT_SALES - LAG(TOT_SALES) OVER(ORDER BY MONTHS)) 
+/ LAG(TOT_SALES) OVER(ORDER BY MONTHS) * 100 ,2)
+ AS MONTHLY_GROWTH
+FROM MONTHLY_SALES
+ORDER BY MONTHS;
+
+
+
