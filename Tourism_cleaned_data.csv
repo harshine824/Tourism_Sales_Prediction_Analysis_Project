@@ -1,0 +1,301 @@
+﻿Booking_ID,Booking_Date,Travel_Date,Package_Name,Destination,Customer_Type,Age,Gender,Number_of_Travelers,Price_Per_Person,Discount_Percent,Sales_Amount,Season,Payment_Method,Booking_Channel,Booking_Year,Booking_Month,Quarter
+1,02-08-2025,21-08-2025,Kerala Family Tour,Kerala,Solo,33,Male,3,15679,20,37629.6,Monsoon,Net Banking,Website,2025,August,Q3
+2,24-04-2025,22-06-2025,Kerala Backwaters,Kerala,Family,31,Male,1,23195,5,22035.25,Monsoon,Net Banking,Walk-in,2025,April,Q2
+3,28-03-2023,29-05-2023,Coorg Nature Tour,Karnataka,Couple,62,Female,6,15552,5,88646.4,Summer,Credit Card,Mobile App,2023,March,Q1
+4,29-07-2022,14-08-2022,Andaman Beach Escape,Andaman,Solo,40,Female,1,38527,15,32747.95,Monsoon,UPI,Walk-in,2022,July,Q3
+5,11-06-2022,25-08-2022,Karnataka Explorer,Karnataka,Solo,54,Male,2,11750,20,18800,Monsoon,Credit Card,Mobile App,2022,June,Q2
+6,13-06-2022,17-07-2022,Goa Family Tour,Goa,Solo,47,Female,3,24065,10,64975.5,Monsoon,Credit Card,Mobile App,2022,June,Q2
+7,08-12-2025,05-03-2026,Goa Couple Escape,Goa,Couple,52,Male,3,25573,10,69047.1,Summer,Debit Card,Travel Agency,2025,December,Q4
+8,03-11-2025,19-12-2025,Kerala Backwaters,Kerala,Family,38,Female,5,15084,5,71649,Winter,Net Banking,Mobile App,2025,November,Q4
+9,12-03-2023,08-06-2023,Nainital Holiday,Uttarakhand,Friends,27,Female,3,20040,20,48096,Monsoon,Net Banking,Mobile App,2023,March,Q1
+10,10-03-2026,28-05-2026,Andaman Couple Tour,Andaman,Friends,41,Male,3,39348,10,106239.6,Summer,UPI,Website,2026,March,Q1
+11,30-10-2026,18-11-2026,Tamil Nadu Heritage Tour,Tamil Nadu,Couple,61,Female,2,14304,10,25747.2,Winter,Net Banking,Walk-in,2026,October,Q4
+12,19-12-2024,25-01-2025,Kerala Family Tour,Kerala,Family,61,Female,6,15827,10,85465.8,Winter,Cash,Travel Agency,2024,December,Q4
+13,18-07-2024,23-07-2024,Karnataka Explorer,Karnataka,Couple,50,Male,5,21468,15,91239,Monsoon,Net Banking,Travel Agency,2024,July,Q3
+14,10-11-2022,01-01-2023,Tamil Nadu Heritage Tour,Tamil Nadu,Family,56,Female,8,8319,0,66552,Winter,Debit Card,Mobile App,2022,November,Q4
+15,06-05-2023,18-05-2023,Rajasthan Desert Safari,Rajasthan,Family,23,Female,2,29727,5,56481.3,Summer,Credit Card,Walk-in,2023,May,Q2
+16,30-01-2025,25-02-2025,Karnataka Explorer,Karnataka,Friends,31,Male,5,17537,20,70148,Winter,Debit Card,Walk-in,2025,January,Q1
+17,25-11-2024,26-01-2025,Goa Beach Holiday,Goa,Couple,22,Female,1,27638,15,23492.3,Winter,Credit Card,Travel Agency,2024,November,Q4
+18,15-01-2022,29-01-2022,Kerala Backwaters,Kerala,Family,20,Female,2,22423,5,42603.7,Winter,Debit Card,Walk-in,2022,January,Q1
+19,15-03-2023,28-05-2023,Tamil Nadu Heritage Tour,Tamil Nadu,Friends,33,Female,7,11119,0,77833,Summer,UPI,Walk-in,2023,March,Q1
+20,27-12-2023,24-02-2024,Andaman Adventure,Andaman,Family,61,Male,1,37596,20,30076.8,Winter,Debit Card,Website,2023,December,Q4
+21,25-05-2023,23-06-2023,Rajasthan Desert Safari,Rajasthan,Friends,26,Female,3,25563,10,69020.1,Monsoon,Credit Card,Website,2023,May,Q2
+22,26-06-2024,09-09-2024,Goa Beach Holiday,Goa,Family,23,Male,3,24658,10,66576.6,Autumn,Cash,Travel Agency,2024,June,Q2
+23,06-11-2026,01-01-2027,Kerala Backwaters,Kerala,Friends,18,Female,5,21454,10,96543,Winter,Cash,Walk-in,2026,November,Q4
+24,14-11-2022,13-12-2022,Coorg Nature Tour,Karnataka,Family,55,Male,6,11936,0,71616,Winter,Net Banking,Walk-in,2022,November,Q4
+25,26-10-2024,06-01-2025,Ooty Hill Tour,Tamil Nadu,Family,29,Male,2,11853,10,21335.4,Winter,UPI,Travel Agency,2024,October,Q4
+26,31-03-2025,20-06-2025,Kerala Family Tour,Kerala,Family,44,Female,5,17346,20,69384,Monsoon,Debit Card,Travel Agency,2025,March,Q1
+27,28-06-2023,22-08-2023,Tamil Nadu Heritage Tour,Tamil Nadu,Solo,47,Female,2,8152,10,14673.6,Monsoon,Net Banking,Website,2023,June,Q2
+28,31-05-2022,12-08-2022,Rajasthan Desert Safari,Rajasthan,Solo,26,Female,2,25002,10,45003.6,Monsoon,Debit Card,Travel Agency,2022,May,Q2
+29,16-06-2024,29-08-2024,Karnataka Explorer,Karnataka,Family,60,Female,2,13200,10,23760,Monsoon,UPI,Website,2024,June,Q2
+30,01-03-2026,15-05-2026,Kodaikanal Escape,Tamil Nadu,Solo,56,Male,6,11335,20,54408,Summer,Debit Card,Walk-in,2026,March,Q1
+31,30-05-2023,10-06-2023,Goa Couple Escape,Goa,Friends,35,Male,1,23464,5,22290.8,Monsoon,Debit Card,Travel Agency,2023,May,Q2
+32,27-02-2026,29-04-2026,Andaman Couple Tour,Andaman,Family,25,Male,3,39938,0,119814,Summer,Debit Card,Travel Agency,2026,February,Q1
+33,30-05-2024,20-06-2024,Munnar Escape,Kerala,Solo,20,Female,4,18088,20,57881.6,Monsoon,UPI,Mobile App,2024,May,Q2
+34,17-05-2026,01-08-2026,Andaman Couple Tour,Andaman,Couple,33,Male,3,37755,0,113265,Monsoon,Credit Card,Mobile App,2026,May,Q2
+35,22-05-2026,18-07-2026,Jaipur Udaipur Tour,Rajasthan,Couple,62,Male,7,21634,10,136294.2,Monsoon,Credit Card,Travel Agency,2026,May,Q2
+36,31-07-2026,02-10-2026,Shimla Holiday,Himachal Pradesh,Couple,32,Male,4,30528,10,109900.8,Autumn,Debit Card,Website,2026,July,Q3
+37,03-05-2026,12-06-2026,Himachal Family Tour,Himachal Pradesh,Friends,61,Female,1,25889,10,23300.1,Monsoon,Credit Card,Mobile App,2026,May,Q2
+38,20-03-2022,07-04-2022,Andaman Adventure,Andaman,Solo,45,Male,7,40446,5,268965.9,Summer,Debit Card,Website,2022,March,Q1
+39,22-12-2025,20-02-2026,Kerala Family Tour,Kerala,Couple,41,Female,2,24882,10,44787.6,Winter,Net Banking,Mobile App,2025,December,Q4
+40,20-09-2025,10-10-2025,Karnataka Explorer,Karnataka,Solo,60,Female,6,17592,20,84441.6,Autumn,Debit Card,Travel Agency,2025,September,Q3
+41,28-01-2023,27-03-2023,Andaman Couple Tour,Andaman,Couple,57,Female,7,39977,0,279839,Summer,Debit Card,Mobile App,2023,January,Q1
+42,07-03-2023,06-05-2023,Shimla Holiday,Himachal Pradesh,Friends,46,Male,8,26780,20,171392,Summer,UPI,Mobile App,2023,March,Q1
+43,21-11-2024,18-02-2025,Manali Adventure,Himachal Pradesh,Couple,61,Female,4,27262,5,103595.6,Winter,UPI,Website,2024,November,Q4
+44,17-05-2023,21-07-2023,Goa Family Tour,Goa,Friends,58,Male,7,26099,10,164423.7,Monsoon,Credit Card,Travel Agency,2023,May,Q2
+45,05-09-2025,10-09-2025,Goa Family Tour,Goa,Couple,29,Female,1,27132,5,25775.4,Autumn,UPI,Walk-in,2025,September,Q3
+46,01-10-2022,04-12-2022,Shimla Holiday,Himachal Pradesh,Friends,53,Female,3,31777,10,85797.9,Winter,Debit Card,Travel Agency,2022,October,Q4
+47,17-09-2026,12-12-2026,Karnataka Explorer,Karnataka,Friends,58,Male,5,18206,0,91030,Winter,Debit Card,Travel Agency,2026,September,Q3
+48,11-07-2023,27-08-2023,Himachal Family Tour,Himachal Pradesh,Family,26,Male,4,30275,20,96880,Monsoon,Credit Card,Travel Agency,2023,July,Q3
+49,12-05-2022,09-07-2022,Andaman Adventure,Andaman,Friends,44,Male,4,37883,10,136378.8,Monsoon,Net Banking,Website,2022,May,Q2
+50,21-10-2026,07-01-2027,Andaman Adventure,Andaman,Family,40,Female,7,37865,15,225296.75,Winter,Net Banking,Travel Agency,2026,October,Q4
+51,26-09-2024,29-10-2024,Mysore Heritage Tour,Karnataka,Friends,19,Female,6,21958,20,105398.4,Autumn,Cash,Travel Agency,2024,September,Q3
+52,18-09-2026,21-11-2026,Tamil Nadu Heritage Tour,Tamil Nadu,Family,43,Male,2,18530,10,33354,Winter,Credit Card,Walk-in,2026,September,Q3
+53,08-01-2023,19-01-2023,Mysore Heritage Tour,Karnataka,Solo,31,Female,6,16529,10,89256.6,Winter,Debit Card,Walk-in,2023,January,Q1
+54,01-06-2023,16-06-2023,Rishikesh Adventure,Uttarakhand,Family,40,Male,2,26678,0,53356,Monsoon,UPI,Travel Agency,2023,June,Q2
+55,13-02-2023,20-02-2023,Ooty Hill Tour,Tamil Nadu,Couple,48,Male,4,15619,20,49980.8,Winter,Debit Card,Mobile App,2023,February,Q1
+56,10-12-2022,02-03-2023,Goa Beach Holiday,Goa,Solo,24,Male,5,27433,20,109732,Summer,Cash,Walk-in,2022,December,Q4
+57,04-01-2026,03-02-2026,Goa Couple Escape,Goa,Couple,24,Female,2,27272,0,54544,Winter,Debit Card,Walk-in,2026,January,Q1
+58,16-09-2025,07-11-2025,Goa Couple Escape,Goa,Solo,18,Female,8,19729,10,142048.8,Winter,Debit Card,Walk-in,2025,September,Q3
+59,19-12-2025,12-01-2026,Andaman Beach Escape,Andaman,Solo,57,Female,8,38136,20,244070.4,Winter,Net Banking,Mobile App,2025,December,Q4
+60,23-10-2023,28-11-2023,Goa Family Tour,Goa,Friends,33,Female,7,23511,0,164577,Winter,Cash,Mobile App,2023,October,Q4
+61,08-01-2023,16-03-2023,Jaipur Udaipur Tour,Rajasthan,Solo,39,Female,5,30106,0,150530,Summer,Net Banking,Travel Agency,2023,January,Q1
+62,25-06-2022,30-07-2022,Andaman Adventure,Andaman,Couple,62,Female,8,38342,0,306736,Monsoon,UPI,Mobile App,2022,June,Q2
+63,30-03-2023,25-05-2023,Jaipur Udaipur Tour,Rajasthan,Solo,48,Female,7,30017,10,189107.1,Summer,Debit Card,Walk-in,2023,March,Q1
+64,09-07-2023,22-08-2023,Coorg Nature Tour,Karnataka,Family,64,Male,6,12958,20,62198.4,Monsoon,Net Banking,Travel Agency,2023,July,Q3
+65,28-01-2023,01-03-2023,Nainital Holiday,Uttarakhand,Solo,24,Male,5,19727,10,88771.5,Summer,Credit Card,Mobile App,2023,January,Q1
+66,29-01-2022,12-04-2022,Kodaikanal Escape,Tamil Nadu,Family,21,Female,3,18450,10,49815,Summer,UPI,Website,2022,January,Q1
+67,21-03-2025,01-05-2025,Nainital Holiday,Uttarakhand,Friends,39,Male,1,20136,10,18122.4,Summer,UPI,Website,2025,March,Q1
+68,31-03-2024,06-06-2024,Goa Couple Escape,Goa,Family,27,Male,5,19395,5,92126.25,Monsoon,UPI,Walk-in,2024,March,Q1
+69,26-05-2025,15-08-2025,Rajasthan Desert Safari,Rajasthan,Friends,46,Female,5,30642,10,137889,Monsoon,Debit Card,Website,2025,May,Q2
+70,02-06-2025,19-06-2025,Rajasthan Desert Safari,Rajasthan,Couple,34,Female,3,24929,5,71047.65,Monsoon,Net Banking,Website,2025,June,Q2
+71,17-11-2022,22-11-2022,Andaman Adventure,Andaman,Friends,36,Male,4,35720,20,114304,Winter,Debit Card,Walk-in,2022,November,Q4
+72,26-05-2022,29-06-2022,Karnataka Explorer,Karnataka,Couple,45,Male,4,21610,5,82118,Monsoon,Debit Card,Travel Agency,2022,May,Q2
+73,27-05-2022,08-06-2022,Kodaikanal Escape,Tamil Nadu,Solo,46,Male,8,12982,20,83084.8,Monsoon,Cash,Mobile App,2022,May,Q2
+74,21-10-2024,03-01-2025,Nainital Holiday,Uttarakhand,Family,56,Male,7,21280,15,126616,Winter,Debit Card,Website,2024,October,Q4
+75,07-07-2022,10-08-2022,Kerala Family Tour,Kerala,Solo,54,Male,3,21708,15,55355.4,Monsoon,Cash,Mobile App,2022,July,Q3
+76,07-01-2023,27-03-2023,Andaman Couple Tour,Andaman,Friends,23,Female,6,37690,10,203526,Summer,Debit Card,Website,2023,January,Q1
+77,23-10-2026,17-11-2026,Shimla Holiday,Himachal Pradesh,Friends,36,Female,1,31451,0,31451,Winter,Debit Card,Mobile App,2026,October,Q4
+78,25-10-2023,13-11-2023,Andaman Couple Tour,Andaman,Family,60,Female,7,31888,5,212055.2,Winter,Net Banking,Mobile App,2023,October,Q4
+79,29-06-2025,05-09-2025,Rishikesh Adventure,Uttarakhand,Couple,35,Male,5,23178,20,92712,Autumn,Cash,Website,2025,June,Q2
+80,01-03-2022,25-05-2022,Rajasthan Desert Safari,Rajasthan,Couple,37,Male,7,22527,5,149804.55,Summer,UPI,Walk-in,2022,March,Q1
+81,29-08-2022,24-11-2022,Kodaikanal Escape,Tamil Nadu,Solo,50,Female,7,15905,10,100201.5,Winter,Credit Card,Walk-in,2022,August,Q3
+82,02-02-2025,25-02-2025,Andaman Beach Escape,Andaman,Couple,22,Female,7,36568,15,217579.6,Winter,Debit Card,Website,2025,February,Q1
+83,03-08-2023,15-09-2023,Rishikesh Adventure,Uttarakhand,Friends,52,Female,6,21446,15,109374.6,Autumn,Net Banking,Walk-in,2023,August,Q3
+84,21-07-2024,05-09-2024,Rajasthan Desert Safari,Rajasthan,Couple,54,Female,4,27730,0,110920,Autumn,Debit Card,Walk-in,2024,July,Q3
+85,15-12-2025,06-02-2026,Andaman Couple Tour,Andaman,Couple,49,Male,3,39229,15,100033.95,Winter,Debit Card,Website,2025,December,Q4
+86,26-11-2026,26-01-2027,Goa Couple Escape,Goa,Friends,18,Male,7,28727,5,191034.55,Winter,UPI,Walk-in,2026,November,Q4
+87,20-05-2026,27-06-2026,Himachal Family Tour,Himachal Pradesh,Friends,59,Male,6,32742,10,176806.8,Monsoon,Debit Card,Walk-in,2026,May,Q2
+88,22-11-2026,04-02-2027,Kerala Family Tour,Kerala,Family,33,Female,4,15480,10,55728,Winter,UPI,Website,2026,November,Q4
+89,27-06-2024,23-07-2024,Coorg Nature Tour,Karnataka,Family,38,Male,5,16873,10,75928.5,Monsoon,Cash,Travel Agency,2024,June,Q2
+90,16-05-2023,27-07-2023,Andaman Couple Tour,Andaman,Couple,28,Male,2,40985,10,73773,Monsoon,Net Banking,Travel Agency,2023,May,Q2
+91,16-10-2024,03-01-2025,Ooty Hill Tour,Tamil Nadu,Friends,58,Female,8,12183,20,77971.2,Winter,UPI,Walk-in,2024,October,Q4
+92,13-08-2023,26-10-2023,Ooty Hill Tour,Tamil Nadu,Friends,40,Female,7,12097,10,76211.1,Autumn,Debit Card,Travel Agency,2023,August,Q3
+93,27-02-2024,03-05-2024,Goa Beach Holiday,Goa,Friends,54,Female,5,22837,0,114185,Summer,Cash,Mobile App,2024,February,Q1
+94,17-01-2022,04-04-2022,Kerala Family Tour,Kerala,Friends,36,Male,6,17588,20,84422.4,Summer,Credit Card,Mobile App,2022,January,Q1
+95,20-10-2025,17-01-2026,Tamil Nadu Heritage Tour,Tamil Nadu,Family,58,Male,5,15222,0,76110,Winter,Net Banking,Mobile App,2025,October,Q4
+96,08-02-2026,01-03-2026,Goa Family Tour,Goa,Solo,65,Female,3,21289,5,60673.65,Summer,Net Banking,Mobile App,2026,February,Q1
+97,23-12-2024,02-03-2025,Coorg Nature Tour,Karnataka,Solo,48,Female,6,12886,10,69584.4,Summer,UPI,Travel Agency,2024,December,Q4
+98,25-03-2026,27-04-2026,Andaman Couple Tour,Andaman,Solo,23,Female,1,35332,15,30032.2,Summer,UPI,Walk-in,2026,March,Q1
+99,25-01-2024,03-03-2024,Andaman Couple Tour,Andaman,Solo,24,Male,8,31410,15,213588,Summer,Net Banking,Mobile App,2024,January,Q1
+100,03-06-2025,06-07-2025,Goa Couple Escape,Goa,Friends,62,Female,7,19911,5,132408.15,Monsoon,UPI,Website,2025,June,Q2
+101,16-09-2023,23-11-2023,Goa Beach Holiday,Goa,Couple,52,Male,7,25432,10,160221.6,Winter,Net Banking,Walk-in,2023,September,Q3
+102,17-04-2025,11-05-2025,Andaman Couple Tour,Andaman,Family,49,Female,5,31536,20,126144,Summer,Debit Card,Travel Agency,2025,April,Q2
+103,27-06-2024,27-08-2024,Jaipur Udaipur Tour,Rajasthan,Family,61,Female,6,21992,10,118756.8,Monsoon,Debit Card,Travel Agency,2024,June,Q2
+104,08-09-2022,10-11-2022,Goa Couple Escape,Goa,Couple,59,Male,1,23464,5,22290.8,Winter,Credit Card,Travel Agency,2022,September,Q3
+105,21-05-2022,04-08-2022,Rajasthan Desert Safari,Rajasthan,Couple,32,Female,3,30764,0,92292,Monsoon,Debit Card,Travel Agency,2022,May,Q2
+106,24-09-2022,07-12-2022,Coorg Nature Tour,Karnataka,Family,60,Male,3,11243,10,30356.1,Winter,Credit Card,Mobile App,2022,September,Q3
+107,02-02-2022,01-03-2022,Coorg Nature Tour,Karnataka,Couple,65,Female,2,12041,10,21673.8,Summer,Cash,Mobile App,2022,February,Q1
+108,17-11-2024,05-02-2025,Goa Family Tour,Goa,Couple,57,Male,5,25504,20,102016,Winter,UPI,Website,2024,November,Q4
+109,07-09-2024,02-11-2024,Andaman Couple Tour,Andaman,Family,49,Female,2,32323,10,58181.4,Winter,Net Banking,Travel Agency,2024,September,Q3
+110,15-05-2022,05-06-2022,Karnataka Explorer,Karnataka,Solo,42,Female,8,19282,15,131117.6,Monsoon,Cash,Website,2022,May,Q2
+111,13-06-2026,02-07-2026,Jaipur Udaipur Tour,Rajasthan,Friends,32,Female,6,28430,10,153522,Monsoon,Cash,Website,2026,June,Q2
+112,03-10-2023,01-12-2023,Himachal Family Tour,Himachal Pradesh,Solo,41,Male,8,25099,0,200792,Winter,UPI,Website,2023,October,Q4
+113,03-06-2024,20-06-2024,Manali Adventure,Himachal Pradesh,Family,55,Female,2,30730,10,55314,Monsoon,Cash,Website,2024,June,Q2
+114,13-08-2023,02-11-2023,Mysore Heritage Tour,Karnataka,Family,54,Male,3,21759,10,58749.3,Winter,Credit Card,Website,2023,August,Q3
+115,19-12-2023,04-03-2024,Manali Adventure,Himachal Pradesh,Solo,54,Male,7,33190,15,197480.5,Summer,Net Banking,Website,2023,December,Q4
+116,01-06-2025,29-08-2025,Coorg Nature Tour,Karnataka,Couple,35,Female,6,16751,0,100506,Monsoon,Credit Card,Travel Agency,2025,June,Q2
+117,05-03-2025,02-06-2025,Andaman Beach Escape,Andaman,Couple,65,Male,2,39691,5,75412.9,Monsoon,Cash,Walk-in,2025,March,Q1
+118,18-07-2024,04-09-2024,Kodaikanal Escape,Tamil Nadu,Solo,64,Female,2,8861,5,16835.9,Autumn,Credit Card,Website,2024,July,Q3
+119,12-10-2025,27-10-2025,Mysore Heritage Tour,Karnataka,Friends,49,Female,7,15475,5,102908.75,Autumn,Net Banking,Website,2025,October,Q4
+120,08-12-2023,06-02-2024,Goa Family Tour,Goa,Friends,51,Female,1,21612,10,19450.8,Winter,Net Banking,Website,2023,December,Q4
+121,16-01-2022,16-02-2022,Coorg Nature Tour,Karnataka,Couple,34,Female,6,12965,0,77790,Winter,Cash,Walk-in,2022,January,Q1
+122,26-12-2022,16-01-2023,Andaman Couple Tour,Andaman,Couple,50,Female,2,37505,20,60008,Winter,UPI,Walk-in,2022,December,Q4
+123,08-02-2022,12-04-2022,Goa Family Tour,Goa,Friends,54,Female,7,22743,0,159201,Summer,Cash,Website,2022,February,Q1
+124,28-10-2023,23-11-2023,Uttarakhand Nature Tour,Uttarakhand,Solo,23,Female,2,19986,10,35974.8,Winter,Net Banking,Walk-in,2023,October,Q4
+125,09-12-2024,24-12-2024,Andaman Adventure,Andaman,Solo,32,Female,3,32251,15,82240.05,Winter,UPI,Travel Agency,2024,December,Q4
+126,09-05-2026,27-06-2026,Himachal Family Tour,Himachal Pradesh,Couple,33,Male,3,28193,5,80350.05,Monsoon,Credit Card,Travel Agency,2026,May,Q2
+127,06-04-2026,03-07-2026,Goa Beach Holiday,Goa,Friends,47,Female,6,28276,10,152690.4,Monsoon,Credit Card,Walk-in,2026,April,Q2
+128,20-05-2022,24-07-2022,Uttarakhand Nature Tour,Uttarakhand,Solo,35,Male,6,24312,0,145872,Monsoon,Debit Card,Walk-in,2022,May,Q2
+129,14-07-2024,23-07-2024,Munnar Escape,Kerala,Solo,22,Male,7,21581,15,128406.95,Monsoon,Net Banking,Website,2024,July,Q3
+130,10-07-2024,26-09-2024,Jaipur Udaipur Tour,Rajasthan,Friends,50,Male,1,28381,0,28381,Autumn,Debit Card,Website,2024,July,Q3
+131,30-10-2024,25-01-2025,Ooty Hill Tour,Tamil Nadu,Couple,63,Female,8,16586,15,112784.8,Winter,Net Banking,Travel Agency,2024,October,Q4
+132,16-01-2024,08-03-2024,Mysore Heritage Tour,Karnataka,Friends,39,Male,6,12079,10,65226.6,Summer,UPI,Walk-in,2024,January,Q1
+133,05-08-2023,11-09-2023,Kodaikanal Escape,Tamil Nadu,Family,55,Male,6,13082,20,62793.6,Autumn,Cash,Travel Agency,2023,August,Q3
+134,03-05-2025,18-05-2025,Karnataka Explorer,Karnataka,Friends,59,Female,3,21979,20,52749.6,Summer,Net Banking,Website,2025,May,Q2
+135,16-08-2025,14-11-2025,Andaman Couple Tour,Andaman,Solo,19,Female,5,33953,5,161276.75,Winter,Debit Card,Walk-in,2025,August,Q3
+136,29-01-2023,03-03-2023,Ooty Hill Tour,Tamil Nadu,Family,36,Male,1,18845,10,16960.5,Summer,Net Banking,Travel Agency,2023,January,Q1
+137,08-05-2025,30-06-2025,Ooty Hill Tour,Tamil Nadu,Couple,62,Male,8,8715,10,62748,Monsoon,Debit Card,Travel Agency,2025,May,Q2
+138,28-06-2024,19-09-2024,Karnataka Explorer,Karnataka,Friends,32,Male,5,18684,5,88749,Autumn,Debit Card,Walk-in,2024,June,Q2
+139,03-08-2024,13-09-2024,Andaman Couple Tour,Andaman,Friends,28,Male,3,35096,0,105288,Autumn,Cash,Mobile App,2024,August,Q3
+140,09-02-2025,27-02-2025,Goa Family Tour,Goa,Family,28,Female,8,26410,5,200716,Winter,Cash,Website,2025,February,Q1
+141,31-03-2023,01-06-2023,Manali Adventure,Himachal Pradesh,Friends,21,Female,6,27862,10,150454.8,Monsoon,UPI,Mobile App,2023,March,Q1
+142,05-04-2023,13-04-2023,Manali Adventure,Himachal Pradesh,Solo,27,Male,1,28700,10,25830,Summer,Credit Card,Walk-in,2023,April,Q2
+143,07-07-2024,28-09-2024,Kerala Backwaters,Kerala,Family,34,Male,3,22991,20,55178.4,Autumn,Net Banking,Walk-in,2024,July,Q3
+144,16-08-2022,26-09-2022,Jaipur Udaipur Tour,Rajasthan,Family,21,Male,7,31468,15,187234.6,Autumn,Cash,Website,2022,August,Q3
+145,16-08-2022,23-10-2022,Kerala Family Tour,Kerala,Couple,63,Male,5,21032,0,105160,Autumn,Net Banking,Mobile App,2022,August,Q3
+146,08-05-2023,25-07-2023,Andaman Beach Escape,Andaman,Family,51,Female,2,39618,15,67350.6,Monsoon,Net Banking,Website,2023,May,Q2
+147,10-03-2024,14-05-2024,Kerala Family Tour,Kerala,Friends,41,Female,1,19850,0,19850,Summer,Debit Card,Travel Agency,2024,March,Q1
+148,10-02-2026,10-05-2026,Goa Couple Escape,Goa,Solo,26,Male,6,26945,10,145503,Summer,Credit Card,Walk-in,2026,February,Q1
+149,25-11-2025,30-01-2026,Ooty Hill Tour,Tamil Nadu,Family,63,Female,1,12807,5,12166.65,Winter,UPI,Travel Agency,2025,November,Q4
+150,20-12-2026,30-12-2026,Shimla Holiday,Himachal Pradesh,Friends,52,Female,5,24599,20,98396,Winter,Credit Card,Mobile App,2026,December,Q4
+151,02-01-2024,13-01-2024,Shimla Holiday,Himachal Pradesh,Family,41,Female,7,31204,10,196585.2,Winter,Debit Card,Travel Agency,2024,January,Q1
+152,13-10-2024,20-12-2024,Himachal Family Tour,Himachal Pradesh,Solo,23,Female,2,31055,15,52793.5,Winter,Credit Card,Mobile App,2024,October,Q4
+153,20-10-2023,07-11-2023,Goa Family Tour,Goa,Solo,37,Female,7,20730,20,116088,Winter,Cash,Mobile App,2023,October,Q4
+154,04-07-2024,14-07-2024,Himachal Family Tour,Himachal Pradesh,Friends,35,Male,2,34996,20,55993.6,Monsoon,Cash,Mobile App,2024,July,Q3
+155,16-11-2024,11-12-2024,Kerala Backwaters,Kerala,Friends,34,Male,2,17866,20,28585.6,Winter,Debit Card,Mobile App,2024,November,Q4
+156,24-02-2024,11-05-2024,Kerala Family Tour,Kerala,Couple,61,Female,6,20095,10,108513,Summer,UPI,Travel Agency,2024,February,Q1
+157,20-12-2024,09-02-2025,Andaman Adventure,Andaman,Solo,33,Male,1,34048,10,30643.2,Winter,Net Banking,Walk-in,2024,December,Q4
+158,24-02-2025,16-03-2025,Mysore Heritage Tour,Karnataka,Friends,31,Female,8,14279,0,114232,Summer,Credit Card,Website,2025,February,Q1
+159,14-07-2024,10-08-2024,Rishikesh Adventure,Uttarakhand,Solo,60,Female,2,25011,15,42518.7,Monsoon,Debit Card,Mobile App,2024,July,Q3
+160,10-10-2026,04-11-2026,Kodaikanal Escape,Tamil Nadu,Couple,25,Male,3,11878,10,32070.6,Winter,UPI,Mobile App,2026,October,Q4
+161,08-02-2025,27-04-2025,Shimla Holiday,Himachal Pradesh,Couple,57,Male,2,29067,10,52320.6,Summer,Cash,Walk-in,2025,February,Q1
+162,25-04-2026,21-06-2026,Goa Beach Holiday,Goa,Solo,59,Male,8,25632,20,164044.8,Monsoon,Net Banking,Mobile App,2026,April,Q2
+163,20-09-2022,04-12-2022,Ooty Hill Tour,Tamil Nadu,Friends,50,Male,2,16488,20,31327.2,Winter,Debit Card,Travel Agency,2022,September,Q3
+164,28-11-2022,13-01-2023,Jaipur Udaipur Tour,Rajasthan,Solo,23,Female,4,31404,15,106773.6,Winter,Debit Card,Travel Agency,2022,November,Q4
+165,04-07-2025,16-08-2025,Goa Couple Escape,Goa,Couple,55,Male,3,28792,15,73419.6,Monsoon,Net Banking,Mobile App,2025,July,Q3
+166,22-09-2026,08-12-2026,Kerala Backwaters,Kerala,Family,52,Female,4,23373,10,84142.8,Winter,Net Banking,Website,2026,September,Q3
+167,16-10-2024,09-01-2025,Karnataka Explorer,Karnataka,Solo,48,Male,7,15873,10,99999.9,Winter,UPI,Website,2024,October,Q4
+168,20-11-2022,20-01-2023,Andaman Adventure,Andaman,Friends,31,Female,3,36121,20,86690.4,Winter,Debit Card,Mobile App,2022,November,Q4
+169,27-03-2024,17-04-2024,Himachal Family Tour,Himachal Pradesh,Family,38,Male,8,26007,10,187250.4,Summer,Cash,Travel Agency,2024,March,Q1
+170,16-10-2022,02-11-2022,Munnar Escape,Kerala,Friends,57,Female,4,16616,10,59817.6,Winter,Net Banking,Mobile App,2022,October,Q4
+171,24-01-2023,18-02-2023,Uttarakhand Nature Tour,Uttarakhand,Friends,49,Female,8,16379,0,131032,Winter,Cash,Walk-in,2023,January,Q1
+172,09-05-2023,10-06-2023,Manali Adventure,Himachal Pradesh,Family,36,Female,8,28681,15,195030.8,Monsoon,UPI,Website,2023,May,Q2
+173,01-06-2024,23-06-2024,Karnataka Explorer,Karnataka,Solo,43,Female,1,17563,0,17563,Monsoon,Net Banking,Travel Agency,2024,June,Q2
+174,13-01-2024,28-03-2024,Coorg Nature Tour,Karnataka,Friends,50,Female,5,21211,20,84844,Summer,Net Banking,Website,2024,January,Q1
+175,21-09-2022,08-10-2022,Andaman Adventure,Andaman,Solo,53,Female,3,34261,15,87365.55,Autumn,Net Banking,Walk-in,2022,September,Q3
+176,21-10-2024,31-10-2024,Kerala Backwaters,Kerala,Couple,63,Female,8,22508,10,162057.6,Autumn,Credit Card,Travel Agency,2024,October,Q4
+177,03-11-2023,25-01-2024,Manali Adventure,Himachal Pradesh,Friends,57,Female,6,32311,15,164786.1,Winter,Net Banking,Walk-in,2023,November,Q4
+178,22-12-2025,09-03-2026,Mysore Heritage Tour,Karnataka,Family,41,Female,2,17824,15,30300.8,Summer,Debit Card,Website,2025,December,Q4
+179,07-05-2025,11-07-2025,Karnataka Explorer,Karnataka,Couple,64,Male,8,13793,15,93792.4,Monsoon,Net Banking,Walk-in,2025,May,Q2
+180,30-10-2022,05-12-2022,Kerala Family Tour,Kerala,Family,30,Male,8,19139,10,137800.8,Winter,Credit Card,Walk-in,2022,October,Q4
+181,15-11-2025,16-12-2025,Andaman Couple Tour,Andaman,Friends,65,Male,3,39498,5,112569.3,Winter,Net Banking,Mobile App,2025,November,Q4
+182,18-09-2025,23-11-2025,Andaman Adventure,Andaman,Couple,47,Female,6,41539,20,199387.2,Winter,Debit Card,Walk-in,2025,September,Q3
+183,29-01-2023,06-03-2023,Karnataka Explorer,Karnataka,Solo,32,Female,5,14396,20,57584,Summer,Cash,Mobile App,2023,January,Q1
+184,09-09-2024,28-10-2024,Mysore Heritage Tour,Karnataka,Family,54,Female,7,16654,5,110749.1,Autumn,Debit Card,Website,2024,September,Q3
+185,13-08-2023,28-08-2023,Shimla Holiday,Himachal Pradesh,Solo,65,Female,4,27310,15,92854,Monsoon,Debit Card,Mobile App,2023,August,Q3
+186,09-10-2022,27-10-2022,Rajasthan Heritage Tour,Rajasthan,Family,60,Male,4,21860,0,87440,Autumn,Cash,Mobile App,2022,October,Q4
+187,09-01-2026,15-03-2026,Goa Couple Escape,Goa,Couple,18,Male,7,28696,10,180784.8,Summer,Cash,Travel Agency,2026,January,Q1
+188,29-03-2026,09-05-2026,Shimla Holiday,Himachal Pradesh,Family,23,Male,1,26868,10,24181.2,Summer,Credit Card,Website,2026,March,Q1
+189,09-09-2026,03-11-2026,Rishikesh Adventure,Uttarakhand,Solo,20,Male,5,25305,15,107546.25,Winter,UPI,Mobile App,2026,September,Q3
+190,06-08-2023,08-10-2023,Rishikesh Adventure,Uttarakhand,Friends,35,Male,2,21417,5,40692.3,Autumn,Cash,Mobile App,2023,August,Q3
+191,11-01-2026,08-02-2026,Kerala Family Tour,Kerala,Solo,36,Male,3,24009,20,57621.6,Winter,Cash,Walk-in,2026,January,Q1
+192,21-11-2024,06-01-2025,Goa Family Tour,Goa,Family,29,Male,8,23301,5,177087.6,Winter,UPI,Mobile App,2024,November,Q4
+193,25-02-2024,31-03-2024,Nainital Holiday,Uttarakhand,Solo,37,Male,5,26709,10,120190.5,Summer,Credit Card,Website,2024,February,Q1
+194,29-09-2025,19-10-2025,Nainital Holiday,Uttarakhand,Couple,43,Female,2,26464,10,47635.2,Autumn,Debit Card,Travel Agency,2025,September,Q3
+195,25-03-2023,16-04-2023,Rishikesh Adventure,Uttarakhand,Friends,65,Female,7,24998,10,157487.4,Summer,Net Banking,Travel Agency,2023,March,Q1
+196,10-04-2026,16-05-2026,Goa Couple Escape,Goa,Friends,51,Female,2,27243,0,54486,Summer,UPI,Travel Agency,2026,April,Q2
+197,18-03-2025,30-05-2025,Ooty Hill Tour,Tamil Nadu,Solo,51,Female,2,11365,20,18184,Summer,Net Banking,Walk-in,2025,March,Q1
+198,06-07-2022,14-09-2022,Rishikesh Adventure,Uttarakhand,Friends,26,Female,8,25239,0,201912,Autumn,Net Banking,Walk-in,2022,July,Q3
+199,09-10-2025,22-11-2025,Munnar Escape,Kerala,Solo,18,Male,2,14742,10,26535.6,Winter,Debit Card,Website,2025,October,Q4
+200,13-01-2025,25-01-2025,Goa Family Tour,Goa,Family,36,Female,3,20218,20,48523.2,Winter,Cash,Mobile App,2025,January,Q1
+201,31-12-2026,22-02-2027,Nainital Holiday,Uttarakhand,Friends,23,Male,6,17943,5,102275.1,Winter,Net Banking,Walk-in,2026,December,Q4
+202,19-12-2024,09-01-2025,Rajasthan Heritage Tour,Rajasthan,Family,37,Female,7,29715,10,187204.5,Winter,Credit Card,Travel Agency,2024,December,Q4
+203,01-08-2024,19-09-2024,Kodaikanal Escape,Tamil Nadu,Couple,64,Male,1,18816,10,16934.4,Autumn,Net Banking,Website,2024,August,Q3
+204,08-05-2023,08-06-2023,Goa Beach Holiday,Goa,Family,46,Male,4,18724,10,67406.4,Monsoon,Cash,Travel Agency,2023,May,Q2
+205,10-01-2025,11-02-2025,Kerala Backwaters,Kerala,Solo,32,Female,6,17881,10,96557.4,Winter,Credit Card,Travel Agency,2025,January,Q1
+206,26-04-2024,08-06-2024,Coorg Nature Tour,Karnataka,Couple,58,Female,8,11768,10,84729.6,Monsoon,Cash,Mobile App,2024,April,Q2
+207,27-11-2025,24-01-2026,Andaman Beach Escape,Andaman,Solo,42,Male,8,34948,5,265604.8,Winter,Debit Card,Travel Agency,2025,November,Q4
+208,09-07-2026,11-09-2026,Kerala Family Tour,Kerala,Friends,44,Male,7,17978,10,113261.4,Autumn,Credit Card,Mobile App,2026,July,Q3
+209,17-08-2025,01-09-2025,Nainital Holiday,Uttarakhand,Family,52,Male,1,20398,10,18358.2,Autumn,Net Banking,Website,2025,August,Q3
+210,25-11-2026,09-12-2026,Rajasthan Desert Safari,Rajasthan,Couple,48,Male,6,25967,0,155802,Winter,Credit Card,Travel Agency,2026,November,Q4
+211,27-02-2026,19-03-2026,Rishikesh Adventure,Uttarakhand,Couple,43,Male,6,20637,10,111439.8,Summer,Cash,Mobile App,2026,February,Q1
+212,24-09-2023,01-11-2023,Himachal Family Tour,Himachal Pradesh,Friends,47,Male,8,29246,5,222269.6,Winter,Debit Card,Mobile App,2023,September,Q3
+213,27-04-2024,07-05-2024,Rajasthan Desert Safari,Rajasthan,Couple,19,Female,7,25836,5,171809.4,Summer,Credit Card,Mobile App,2024,April,Q2
+214,17-04-2023,09-06-2023,Jaipur Udaipur Tour,Rajasthan,Solo,34,Female,8,28550,5,216980,Monsoon,Debit Card,Travel Agency,2023,April,Q2
+215,14-10-2022,27-12-2022,Rishikesh Adventure,Uttarakhand,Family,51,Male,2,26948,0,53896,Winter,UPI,Walk-in,2022,October,Q4
+216,09-10-2022,02-01-2023,Rajasthan Heritage Tour,Rajasthan,Couple,18,Male,8,27114,0,216912,Winter,Net Banking,Walk-in,2022,October,Q4
+217,12-09-2025,18-11-2025,Kerala Backwaters,Kerala,Friends,18,Male,5,22777,10,102496.5,Winter,UPI,Walk-in,2025,September,Q3
+218,10-07-2026,06-08-2026,Goa Beach Holiday,Goa,Couple,33,Male,5,23807,10,107131.5,Monsoon,Cash,Website,2026,July,Q3
+219,04-02-2024,31-03-2024,Uttarakhand Nature Tour,Uttarakhand,Couple,62,Male,5,17320,20,69280,Summer,UPI,Website,2024,February,Q1
+220,10-04-2024,02-06-2024,Andaman Couple Tour,Andaman,Friends,21,Male,3,32354,10,87355.8,Monsoon,Cash,Mobile App,2024,April,Q2
+221,04-03-2025,21-03-2025,Kerala Backwaters,Kerala,Couple,62,Female,5,14762,0,73810,Summer,Debit Card,Website,2025,March,Q1
+222,03-01-2023,17-02-2023,Kerala Backwaters,Kerala,Couple,63,Female,2,18903,5,35915.7,Winter,Net Banking,Travel Agency,2023,January,Q1
+223,06-03-2025,29-04-2025,Shimla Holiday,Himachal Pradesh,Couple,62,Male,6,24879,0,149274,Summer,Cash,Travel Agency,2025,March,Q1
+224,14-09-2026,28-09-2026,Himachal Family Tour,Himachal Pradesh,Friends,38,Male,5,31381,10,141214.5,Autumn,Credit Card,Mobile App,2026,September,Q3
+225,06-02-2025,31-03-2025,Andaman Beach Escape,Andaman,Friends,23,Female,4,32204,0,128816,Summer,Debit Card,Travel Agency,2025,February,Q1
+226,18-02-2024,14-05-2024,Tamil Nadu Heritage Tour,Tamil Nadu,Friends,38,Female,2,9499,0,18998,Summer,Debit Card,Walk-in,2024,February,Q1
+227,08-01-2024,16-02-2024,Goa Beach Holiday,Goa,Family,29,Female,8,27125,15,184450,Winter,Net Banking,Walk-in,2024,January,Q1
+228,31-07-2022,08-08-2022,Goa Family Tour,Goa,Family,56,Female,7,18202,10,114672.6,Monsoon,Cash,Walk-in,2022,July,Q3
+229,15-05-2026,30-05-2026,Rajasthan Desert Safari,Rajasthan,Couple,61,Female,3,23274,10,62839.8,Summer,Debit Card,Mobile App,2026,May,Q2
+230,06-10-2024,29-10-2024,Goa Beach Holiday,Goa,Friends,35,Female,5,25933,0,129665,Autumn,Debit Card,Mobile App,2024,October,Q4
+231,21-05-2023,14-08-2023,Uttarakhand Nature Tour,Uttarakhand,Couple,47,Male,3,20991,0,62973,Monsoon,Cash,Mobile App,2023,May,Q2
+232,20-09-2026,13-12-2026,Andaman Adventure,Andaman,Friends,39,Female,3,35922,10,96989.4,Winter,Net Banking,Travel Agency,2026,September,Q3
+233,08-09-2024,23-10-2024,Kodaikanal Escape,Tamil Nadu,Solo,36,Female,4,13339,10,48020.4,Autumn,Debit Card,Walk-in,2024,September,Q3
+234,18-01-2024,06-02-2024,Rajasthan Desert Safari,Rajasthan,Couple,61,Male,8,24434,10,175924.8,Winter,Debit Card,Website,2024,January,Q1
+235,05-08-2026,01-10-2026,Rishikesh Adventure,Uttarakhand,Solo,33,Female,3,22932,10,61916.4,Autumn,UPI,Walk-in,2026,August,Q3
+236,09-05-2025,14-07-2025,Andaman Couple Tour,Andaman,Friends,52,Male,6,39796,15,202959.6,Monsoon,UPI,Website,2025,May,Q2
+237,24-04-2026,30-05-2026,Manali Adventure,Himachal Pradesh,Family,54,Female,6,31052,0,186312,Summer,UPI,Website,2026,April,Q2
+238,14-06-2023,17-07-2023,Jaipur Udaipur Tour,Rajasthan,Solo,43,Female,3,26651,0,79953,Monsoon,Cash,Website,2023,June,Q2
+239,29-08-2023,26-10-2023,Goa Beach Holiday,Goa,Couple,40,Female,6,25460,5,145122,Autumn,Net Banking,Walk-in,2023,August,Q3
+240,15-12-2023,18-02-2024,Goa Family Tour,Goa,Friends,38,Male,5,18732,20,74928,Winter,UPI,Website,2023,December,Q4
+241,06-10-2026,23-11-2026,Goa Couple Escape,Goa,Couple,65,Male,3,27042,5,77069.7,Winter,Debit Card,Walk-in,2026,October,Q4
+242,04-08-2024,07-09-2024,Andaman Couple Tour,Andaman,Couple,29,Female,7,31478,20,176276.8,Autumn,Net Banking,Travel Agency,2024,August,Q3
+243,09-07-2024,27-09-2024,Andaman Adventure,Andaman,Family,63,Male,4,35560,20,113792,Autumn,UPI,Website,2024,July,Q3
+244,26-06-2026,07-09-2026,Kodaikanal Escape,Tamil Nadu,Solo,30,Female,2,12298,20,19676.8,Autumn,Cash,Mobile App,2026,June,Q2
+245,07-05-2025,30-06-2025,Andaman Couple Tour,Andaman,Family,40,Female,8,41114,5,312466.4,Monsoon,Debit Card,Website,2025,May,Q2
+246,08-10-2025,30-10-2025,Manali Adventure,Himachal Pradesh,Couple,37,Male,3,30116,20,72278.4,Autumn,Credit Card,Walk-in,2025,October,Q4
+247,06-05-2024,26-07-2024,Tamil Nadu Heritage Tour,Tamil Nadu,Friends,45,Male,8,18412,15,125201.6,Monsoon,Credit Card,Travel Agency,2024,May,Q2
+248,29-09-2024,09-11-2024,Ooty Hill Tour,Tamil Nadu,Solo,46,Male,6,8157,10,44047.8,Winter,Credit Card,Travel Agency,2024,September,Q3
+249,28-07-2026,20-09-2026,Nainital Holiday,Uttarakhand,Friends,44,Female,8,18740,0,149920,Autumn,Net Banking,Website,2026,July,Q3
+250,18-06-2026,21-07-2026,Coorg Nature Tour,Karnataka,Solo,32,Female,3,18492,5,47154.6,Monsoon,Cash,Website,2026,June,Q2
+251,18-03-2025,06-04-2025,Karnataka Explorer,Karnataka,Solo,52,Male,8,19951,5,151627.6,Summer,Cash,Website,2025,March,Q1
+252,16-02-2026,15-05-2026,Jaipur Udaipur Tour,Rajasthan,Family,46,Female,6,22425,10,121095,Summer,UPI,Travel Agency,2026,February,Q1
+253,06-03-2023,25-05-2023,Himachal Family Tour,Himachal Pradesh,Friends,28,Male,4,27390,0,109560,Summer,Net Banking,Mobile App,2023,March,Q1
+254,26-12-2024,04-02-2025,Kodaikanal Escape,Tamil Nadu,Solo,36,Female,2,10221,10,18397.8,Winter,UPI,Mobile App,2024,December,Q4
+255,11-11-2026,07-02-2027,Tamil Nadu Heritage Tour,Tamil Nadu,Couple,33,Male,6,12055,20,57864,Winter,Cash,Walk-in,2026,November,Q4
+256,19-10-2022,05-01-2023,Karnataka Explorer,Karnataka,Friends,42,Female,2,21381,0,42762,Winter,Cash,Mobile App,2022,October,Q4
+257,23-11-2025,14-01-2026,Nainital Holiday,Uttarakhand,Solo,55,Male,2,23511,20,37617.6,Winter,Debit Card,Website,2025,November,Q4
+258,18-06-2026,30-08-2026,Andaman Beach Escape,Andaman,Friends,31,Female,5,36289,10,163300.5,Monsoon,Debit Card,Travel Agency,2026,June,Q2
+259,05-03-2025,11-05-2025,Himachal Family Tour,Himachal Pradesh,Family,20,Male,8,24266,0,194128,Summer,Credit Card,Walk-in,2025,March,Q1
+260,23-07-2024,28-07-2024,Andaman Beach Escape,Andaman,Couple,59,Female,3,35489,0,106467,Monsoon,Debit Card,Mobile App,2024,July,Q3
+261,18-06-2022,09-08-2022,Ooty Hill Tour,Tamil Nadu,Friends,58,Female,4,15032,20,48102.4,Monsoon,UPI,Website,2022,June,Q2
+262,03-01-2022,04-02-2022,Rishikesh Adventure,Uttarakhand,Couple,55,Male,8,16152,0,129216,Winter,Debit Card,Website,2022,January,Q1
+263,28-10-2026,26-12-2026,Kodaikanal Escape,Tamil Nadu,Family,32,Female,2,9678,0,19356,Winter,Debit Card,Mobile App,2026,October,Q4
+264,10-12-2026,22-01-2027,Kodaikanal Escape,Tamil Nadu,Couple,59,Male,2,16691,15,28374.7,Winter,UPI,Travel Agency,2026,December,Q4
+265,20-06-2024,08-08-2024,Rajasthan Desert Safari,Rajasthan,Couple,44,Female,4,22420,0,89680,Monsoon,Credit Card,Website,2024,June,Q2
+266,22-04-2025,15-06-2025,Shimla Holiday,Himachal Pradesh,Solo,26,Male,5,34561,0,172805,Monsoon,Credit Card,Mobile App,2025,April,Q2
+267,15-05-2026,23-05-2026,Coorg Nature Tour,Karnataka,Couple,65,Female,5,21586,0,107930,Summer,Credit Card,Walk-in,2026,May,Q2
+268,01-03-2024,20-03-2024,Jaipur Udaipur Tour,Rajasthan,Family,51,Male,6,26185,5,149254.5,Summer,Cash,Walk-in,2024,March,Q1
+269,19-01-2024,02-04-2024,Kodaikanal Escape,Tamil Nadu,Family,19,Male,1,12295,5,11680.25,Summer,UPI,Website,2024,January,Q1
+270,05-06-2026,30-07-2026,Karnataka Explorer,Karnataka,Friends,45,Female,2,21494,15,36539.8,Monsoon,Net Banking,Travel Agency,2026,June,Q2
+271,23-07-2023,07-08-2023,Coorg Nature Tour,Karnataka,Couple,27,Female,7,20608,20,115404.8,Monsoon,UPI,Mobile App,2023,July,Q3
+272,01-12-2025,30-01-2026,Rajasthan Heritage Tour,Rajasthan,Couple,23,Female,2,28428,15,48327.6,Winter,Net Banking,Website,2025,December,Q4
+273,26-09-2023,25-12-2023,Ooty Hill Tour,Tamil Nadu,Family,63,Male,1,10684,10,9615.6,Winter,Debit Card,Mobile App,2023,September,Q3
+274,08-12-2022,29-01-2023,Tamil Nadu Heritage Tour,Tamil Nadu,Solo,64,Male,1,13488,10,12139.2,Winter,Debit Card,Website,2022,December,Q4
+275,23-06-2023,09-09-2023,Goa Family Tour,Goa,Friends,50,Female,1,26185,15,22257.25,Autumn,Credit Card,Mobile App,2023,June,Q2
+276,19-11-2022,26-12-2022,Goa Couple Escape,Goa,Family,32,Male,1,18201,5,17290.95,Winter,UPI,Walk-in,2022,November,Q4
+277,16-01-2024,10-03-2024,Ooty Hill Tour,Tamil Nadu,Family,53,Female,4,13272,5,50433.6,Summer,Cash,Mobile App,2024,January,Q1
+278,10-07-2023,24-07-2023,Manali Adventure,Himachal Pradesh,Family,29,Male,1,30568,0,30568,Monsoon,Cash,Mobile App,2023,July,Q3
+279,04-05-2026,17-06-2026,Manali Adventure,Himachal Pradesh,Friends,18,Female,4,28777,15,97841.8,Monsoon,Debit Card,Travel Agency,2026,May,Q2
+280,08-08-2024,29-09-2024,Rishikesh Adventure,Uttarakhand,Couple,27,Male,7,16391,5,109000.15,Autumn,Net Banking,Mobile App,2024,August,Q3
+281,26-07-2025,01-08-2025,Manali Adventure,Himachal Pradesh,Friends,65,Female,2,27361,15,46513.7,Monsoon,Credit Card,Walk-in,2025,July,Q3
+282,04-10-2024,16-10-2024,Tamil Nadu Heritage Tour,Tamil Nadu,Solo,23,Male,4,16515,10,59454,Autumn,Debit Card,Walk-in,2024,October,Q4
+283,12-03-2026,27-03-2026,Goa Couple Escape,Goa,Couple,58,Female,2,27697,15,47084.9,Summer,UPI,Walk-in,2026,March,Q1
+284,18-09-2025,09-10-2025,Jaipur Udaipur Tour,Rajasthan,Solo,38,Female,6,26211,10,141539.4,Autumn,Debit Card,Travel Agency,2025,September,Q3
+285,02-06-2022,02-07-2022,Tamil Nadu Heritage Tour,Tamil Nadu,Family,27,Male,3,15365,10,41485.5,Monsoon,Debit Card,Walk-in,2022,June,Q2
+286,05-09-2022,17-11-2022,Manali Adventure,Himachal Pradesh,Friends,37,Female,5,25964,0,129820,Winter,Credit Card,Mobile App,2022,September,Q3
+287,20-08-2026,10-11-2026,Kerala Backwaters,Kerala,Solo,27,Male,4,19828,10,71380.8,Winter,Net Banking,Website,2026,August,Q3
+288,18-10-2025,30-11-2025,Coorg Nature Tour,Karnataka,Family,43,Female,4,12551,10,45183.6,Winter,UPI,Travel Agency,2025,October,Q4
+289,06-09-2022,12-09-2022,Kerala Backwaters,Kerala,Couple,30,Female,6,24326,20,116764.8,Autumn,UPI,Mobile App,2022,September,Q3
+290,23-07-2026,06-08-2026,Kerala Backwaters,Kerala,Couple,59,Female,3,15506,10,41866.2,Monsoon,UPI,Website,2026,July,Q3
+291,02-08-2024,13-08-2024,Tamil Nadu Heritage Tour,Tamil Nadu,Friends,64,Female,8,8483,10,61077.6,Monsoon,Cash,Travel Agency,2024,August,Q3
+292,26-12-2023,27-01-2024,Kodaikanal Escape,Tamil Nadu,Solo,46,Male,1,18061,15,15351.85,Winter,Net Banking,Travel Agency,2023,December,Q4
+293,18-08-2025,29-09-2025,Nainital Holiday,Uttarakhand,Friends,21,Male,5,22275,5,105806.25,Autumn,Cash,Travel Agency,2025,August,Q3
+294,09-08-2025,20-10-2025,Rajasthan Desert Safari,Rajasthan,Family,42,Female,8,29921,10,215431.2,Autumn,Debit Card,Mobile App,2025,August,Q3
+295,06-03-2024,14-04-2024,Ooty Hill Tour,Tamil Nadu,Solo,56,Male,1,12602,0,12602,Summer,Cash,Mobile App,2024,March,Q1
+296,20-04-2026,08-07-2026,Rajasthan Heritage Tour,Rajasthan,Family,33,Male,5,29743,20,118972,Monsoon,UPI,Travel Agency,2026,April,Q2
+297,25-03-2025,18-05-2025,Manali Adventure,Himachal Pradesh,Couple,33,Female,6,33692,0,202152,Summer,Debit Card,Travel Agency,2025,March,Q1
+298,27-02-2025,28-03-2025,Uttarakhand Nature Tour,Uttarakhand,Solo,29,Female,1,17478,0,17478,Summer,Credit Card,Travel Agency,2025,February,Q1
+299,10-02-2022,23-04-2022,Rishikesh Adventure,Uttarakhand,Solo,57,Male,3,21582,20,51796.8,Summer,Credit Card,Mobile App,2022,February,Q1
+300,02-05-2022,09-05-2022,Tamil Nadu Heritage Tour,Tamil Nadu,Couple,25,Female,2,14120,20,22592,Summer,Cash,Website,2022,May,Q2
